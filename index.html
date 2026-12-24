@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>广西民族师范学院图书馆 - 首页</title>
+  <meta name="description" content="广西民族师范学院图书馆读者服务教学演示网站，提供馆藏检索、研讨室预约、借阅查询、电子资源与读者服务。">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- 顶部信息条 -->
+  <div class="topbar">
+    <div class="container">
+      <span class="topbar-info">开放时间：周一至周日 08:00—22:00（法定节假日另行通知）</span>
+      <div class="topbar-links">
+        <a href="services.html">读者指南</a>
+        <a href="about.html">联系我们</a>
+        <a href="about.html">简体中文</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- 导航栏（5 个栏目，移动端折叠为汉堡菜单） -->
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><path d="M4 3h7a3 3 0 0 1 3 3v15a2.5 2.5 0 0 0-2.5-2.5H4V3zm16 0h-7a3 3 0 0 0-3 3v15a2.5 2.5 0 0 1 2.5-2.5H20V3z"/></svg>
+        </span>
+        <span class="brand-text">
+          <b>广西民族师范学院图书馆</b>
+          <small>Guangxi Minzu Normal University Library</small>
+        </span>
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-label="打开导航菜单" aria-expanded="false">☰</button>
+      <nav class="main-nav" id="mainNav">
+        <ul>
+          <li><a href="index.html" data-nav="home" class="active">首页</a></li>
+          <li><a href="collection.html" data-nav="collection">馆藏资源</a></li>
+          <li><a href="services.html" data-nav="services">读者服务</a></li>
+          <li><a href="news.html" data-nav="news">新闻动态</a></li>
+          <li><a href="about.html" data-nav="about">关于我们</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- 轮播横幅 -->
+  <section class="hero">
+    <div class="hero-slides">
+      <div class="hero-slide">
+        <div class="container">
+          <div>
+            <span class="hero-tag">WELCOME TO LIBRARY</span>
+            <h1>在书页之间，<br>遇见<em>更大的世界</em></h1>
+            <p>广西民族师范学院图书馆现有纸质藏书 186 万册、电子图书 320 万种，集借阅、自习、研讨、数字资源与学科服务于一体，为全校师生提供全天候知识服务。</p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="collection.html">检索馆藏</a>
+              <a class="btn btn-outline" href="services.html">查看服务</a>
+            </div>
+          </div>
+          <div class="hero-art" aria-hidden="true">
+            <div class="book-stack">
+              <div class="book b1"></div>
+              <div class="book b2"></div>
+              <div class="book b3"></div>
+              <div class="book b4">阅</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="hero-slide">
+        <div class="container">
+          <div>
+            <span class="hero-tag">STUDY SPACE</span>
+            <h1>小组研讨，<br>一键<em>预约研讨室</em></h1>
+            <p>馆内设有 2—8 人研讨室与多功能研讨间，支持线上选择房间、日期与时段，并可随时查看或取消预约，让团队讨论更高效。</p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="reserve.html">立即预约</a>
+              <a class="btn btn-outline" href="news.html">活动资讯</a>
+            </div>
+          </div>
+          <div class="hero-art" aria-hidden="true">
+            <div class="book-stack">
+              <div class="book b1" style="background:#3f74c4"></div>
+              <div class="book b2" style="background:#c8a24b"></div>
+              <div class="book b3" style="background:#e0e8f6"></div>
+              <div class="book b4">研</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="hero-slide">
+        <div class="container">
+          <div>
+            <span class="hero-tag">READING FESTIVAL</span>
+            <h1>书香校园，<br>第 12 届<em>读书节</em>启幕</h1>
+            <p>名家讲座、读书分享、好书漂流、文献检索大赛等系列活动陆续开展，欢迎同学们走进图书馆，与好书相遇、与思想同行。</p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="news.html">查看详情</a>
+              <a class="btn btn-outline" href="about.html">联系我们</a>
+            </div>
+          </div>
+          <div class="hero-art" aria-hidden="true">
+            <div class="book-stack">
+              <div class="book b1" style="background:#57b08f"></div>
+              <div class="book b2" style="background:#b06fc4"></div>
+              <div class="book b3" style="background:#e0e8f6"></div>
+              <div class="book b4">书</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <button class="hero-arrow prev" aria-label="上一张">‹</button>
+    <button class="hero-arrow next" aria-label="下一张">›</button>
+    <div class="hero-dots"></div>
+  </section>
+
+  <!-- 馆藏快速检索 -->
+  <div class="container search-bar">
+    <form class="search-box" action="collection.html" method="get" role="search">
+      <span class="icon">🔍</span>
+      <input type="text" name="kw" placeholder="输入书名、作者、ISBN 或关键词，例如：机器学习、文学、计算机…" aria-label="馆藏检索">
+      <button class="btn btn-primary" type="submit">检索</button>
+    </form>
+  </div>
+
+  <!-- 快捷入口 -->
+  <section class="section">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="en">Quick Access</span>
+        <h2>快捷服务入口</h2>
+        <p>常用功能一站直达，减少等待时间</p>
+      </div>
+      <div class="quick-grid">
+        <a class="quick-card reveal" href="collection.html">
+          <div class="q-icon">📚</div>
+          <h3>馆藏检索</h3>
+          <p>查询图书在馆状态、馆藏地与可借数量</p>
+        </a>
+        <a class="quick-card reveal" href="reserve.html">
+          <div class="q-icon">🚪</div>
+          <h3>研讨室预约</h3>
+          <p>在线选择研讨室、日期与时段，支持取消</p>
+        </a>
+        <a class="quick-card reveal" href="my-borrow.html">
+          <div class="q-icon">🔄</div>
+          <h3>借阅查询</h3>
+          <p>查看已借图书、续借与逾期提醒</p>
+        </a>
+        <a class="quick-card reveal" href="e-resources.html">
+          <div class="q-icon">💻</div>
+          <h3>电子资源</h3>
+          <p>数据库、电子图书与校外访问指南</p>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 数据统计 -->
+  <section class="section" style="padding-top:0;">
+    <div class="container">
+      <div class="stats reveal">
+        <div class="stat-item">
+          <div class="num" data-count="186" data-suffix="万">0</div>
+          <div class="label">纸质藏书（册）</div>
+        </div>
+        <div class="stat-item">
+          <div class="num" data-count="320" data-suffix="万">0</div>
+          <div class="label">电子图书（种）</div>
+        </div>
+        <div class="stat-item">
+          <div class="num" data-count="96" data-suffix="个">0</div>
+          <div class="label">中外文数据库</div>
+        </div>
+        <div class="stat-item">
+          <div class="num" data-count="2800" data-suffix="座">0</div>
+          <div class="label">阅览自习座位</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 推荐图书 -->
+  <section class="section" style="padding-top:0;">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="en">Recommended Books</span>
+        <h2>编辑推荐好书</h2>
+        <p>馆员精选，本周人气借阅榜单</p>
+      </div>
+      <div class="card-grid">
+        <article class="card reveal">
+          <div class="card-cover c1">📕</div>
+          <div class="card-body">
+            <h3>《活着》</h3>
+            <p>余华代表作，讲述一个人一生的故事，让读者在苦难中读懂生命的韧性。</p>
+            <div class="card-meta"><span class="tag">文学小说</span><span class="tag ok">可借 3 册</span></div>
+          </div>
+        </article>
+        <article class="card reveal">
+          <div class="card-cover c2">📗</div>
+          <div class="card-body">
+            <h3>《深入理解计算机系统》</h3>
+            <p>从程序员视角剖析计算机系统，是计算机专业经典的进阶教材。</p>
+            <div class="card-meta"><span class="tag">计算机</span><span class="tag warn">仅剩 1 册</span></div>
+          </div>
+        </article>
+        <article class="card reveal">
+          <div class="card-cover c3">📘</div>
+          <div class="card-body">
+            <h3>《人类简史》</h3>
+            <p>从认知革命到科学革命，以宏大视角重新审视人类文明的发展脉络。</p>
+            <div class="card-meta"><span class="tag">历史人文</span><span class="tag ok">可借 5 册</span></div>
+          </div>
+        </article>
+        <article class="card reveal">
+          <div class="card-cover c4">📙</div>
+          <div class="card-body">
+            <h3>《经济学原理》</h3>
+            <p>曼昆经典教材，用通俗案例讲解微观与宏观经济学的基本原理。</p>
+            <div class="card-meta"><span class="tag">经济管理</span><span class="tag ok">可借 2 册</span></div>
+          </div>
+        </article>
+        <article class="card reveal">
+          <div class="card-cover c5">📓</div>
+          <div class="card-body">
+            <h3>《算法导论》</h3>
+            <p>系统介绍算法设计与分析，适合作为算法课程学习与考研复习参考书。</p>
+            <div class="card-meta"><span class="tag">计算机</span><span class="tag off">已借出</span></div>
+          </div>
+        </article>
+        <article class="card reveal">
+          <div class="card-cover c6">📔</div>
+          <div class="card-body">
+            <h3>《万物简史》</h3>
+            <p>以生动笔触讲述宇宙、地球与生命的故事，是难得的科普佳作。</p>
+            <div class="card-meta"><span class="tag">自然科学</span><span class="tag ok">可借 4 册</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 最新新闻 -->
+  <section class="section" style="padding-top:0;">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="en">Latest News</span>
+        <h2>馆内最新动态</h2>
+        <p>了解讲座、展览与资源更新信息</p>
+      </div>
+      <div class="news-list">
+        <a class="news-item reveal" href="news.html">
+          <div class="news-date"><b>21</b><span>12月</span></div>
+          <div class="news-content">
+            <h3>关于期末备考期间延长开放时间的通知</h3>
+            <p>12 月 25 日至 1 月 10 日，主馆自习区开放时间延长至 23:00，请同学们合理安排学习时间。</p>
+            <span class="tag">通知公告</span>
+          </div>
+        </a>
+        <a class="news-item reveal" href="news.html">
+          <div class="news-date"><b>18</b><span>12月</span></div>
+          <div class="news-content">
+            <h3>“数据库检索与论文写作”专题讲座报名开启</h3>
+            <p>图书馆学科服务部将讲解如何高效使用中外文数据库、规范引用与查重，欢迎在线报名。</p>
+            <span class="tag">学术讲座</span>
+          </div>
+        </a>
+        <a class="news-item reveal" href="news.html">
+          <div class="news-date"><b>15</b><span>12月</span></div>
+          <div class="news-content">
+            <h3>2026 年读书节“好书漂流”活动获奖名单公示</h3>
+            <p>本次活动共收到漂流图书 1200 余册，经评审产生“最佳漂流图书”与“优秀阅读推广人”。</p>
+            <span class="tag">活动预告</span>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 页脚 -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <div class="brand">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M4 3h7a3 3 0 0 1 3 3v15a2.5 2.5 0 0 0-2.5-2.5H4V3zm16 0h-7a3 3 0 0 0-3 3v15a2.5 2.5 0 0 1 2.5-2.5H20V3z"/></svg>
+          </span>
+          <span class="brand-text"><b>广西民族师范学院图书馆</b><small>Guangxi Minzu Normal University Library</small></span>
+        </div>
+        <p>秉承“读者第一、服务育人”的宗旨，建设集文献保障、信息服务与文化传承于一体的现代化大学图书馆。</p>
+      </div>
+      <div>
+        <h4>快速链接</h4>
+        <ul>
+          <li><a href="index.html">首页</a></li>
+          <li><a href="collection.html">馆藏资源</a></li>
+          <li><a href="services.html">读者服务</a></li>
+          <li><a href="news.html">新闻动态</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>常用服务</h4>
+        <ul>
+          <li><a href="reserve.html">研讨室预约</a></li>
+          <li><a href="my-borrow.html">借阅查询 / 续借</a></li>
+          <li><a href="e-resources.html">电子资源</a></li>
+          <li><a href="about.html">留言咨询</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系方式</h4>
+        <ul>
+          <li>📍 广西崇左市江州区佛子路 23 号</li>
+          <li>📞 0771-7871861</li>
+          <li>✉️ library@gxnun.edu.cn（示例）</li>
+          <li>🕘 08:00—22:00</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      © <span id="year">2026</span> 广西民族师范学院图书馆 · 本网站为《前端企业项目实践》课程实训作品，信息均为虚构演示
+    </div>
+  </footer>
+
+  <button class="back-top" id="backTop" aria-label="回到顶部">↑</button>
+  <script src="js/main.js"></script>
+</body>
+</html>

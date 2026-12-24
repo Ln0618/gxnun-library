@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>研讨室预约 - 广西民族师范学院图书馆</title>
+  <meta name="description" content="在线选择研讨室、日期与时段，提交预约并管理我的预约">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-active="services">
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html" aria-label="广西民族师范学院图书馆首页">
+        <span class="logo-mark">📚</span>
+        <span class="logo-text">
+          <strong>广西民族师范学院图书馆</strong>
+          <small>GUANGXI MINZU NORMAL UNIVERSITY LIBRARY</small>
+        </span>
+      </a>
+      <button class="nav-toggle" type="button" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mainNav">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="main-nav" id="mainNav">
+        <a href="index.html" data-nav="home">首页</a>
+        <a href="collection.html" data-nav="collection">馆藏检索</a>
+        <a href="services.html" data-nav="services">读者服务</a>
+        <a href="news.html" data-nav="news">馆内资讯</a>
+        <a href="about.html" data-nav="about">关于我们</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="page-hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="面包屑导航">
+          <a href="index.html">首页</a><span>/</span>
+          <a href="services.html">读者服务</a><span>/</span>
+          <span>研讨室预约</span>
+        </nav>
+        <h1>研讨室预约</h1>
+        <p>选择合适的研讨室与时段，提交预约后可在本页查看或取消预约。</p>
+      </div>
+    </div>
+
+    <section class="section">
+      <div class="container">
+        <div class="notice-bar">
+          <span class="nb-icon">📌</span>
+          <div>研讨室面向在校师生开放，每间可预约 <b>2—8 人</b>，单次最长 <b>4 小时</b>。请在预约时段开始前 30 分钟内到馆签到；超过签到时间未签到，系统将自动释放房间。每人每天最多可预约 2 个时段。</div>
+        </div>
+
+        <form class="form-card" id="reserveForm" data-custom-validate novalidate>
+          <div class="section-head" style="text-align:left;margin:0 0 22px;">
+            <h2 style="font-size:22px;">填写预约信息</h2>
+          </div>
+
+          <div class="form-group" data-field="room" data-required>
+            <label>选择研讨室 <em>*</em></label>
+            <div class="room-grid">
+              <label class="room-card">
+                <input type="radio" name="room" value="201 研讨室（2—4 人）">
+                <div class="rc-name">201 研讨室</div>
+                <div class="rc-meta">可容纳 2—4 人｜白板、投屏｜位于二楼东侧</div>
+                <span class="rc-tag">适合小组讨论</span>
+              </label>
+              <label class="room-card">
+                <input type="radio" name="room" value="202 研讨室（4—6 人）">
+                <div class="rc-name">202 研讨室</div>
+                <div class="rc-meta">可容纳 4—6 人｜白板、投屏、视频会议设备｜位于二楼东侧</div>
+                <span class="rc-tag">支持线上会议</span>
+              </label>
+              <label class="room-card">
+                <input type="radio" name="room" value="301 研讨室（6—8 人）">
+                <div class="rc-name">301 研讨室</div>
+                <div class="rc-meta">可容纳 6—8 人｜大屏、视频会议、无线投屏｜位于三楼</div>
+                <span class="rc-tag">适合项目答辩</span>
+              </label>
+              <label class="room-card">
+                <input type="radio" name="room" value="305 多功能研讨间（8 人）">
+                <div class="rc-name">305 多功能研讨间</div>
+                <div class="rc-meta">可容纳 8 人｜可移动桌椅、音响、电子白板｜位于三楼西侧</div>
+                <span class="rc-tag">适合工作坊</span>
+              </label>
+            </div>
+            <p class="error-msg"></p>
+            <input type="hidden" id="roomName" name="roomName">
+          </div>
+
+          <div class="form-row">
+            <div class="form-group" data-field="date" data-required>
+              <label for="reserveDate">预约日期 <em>*</em></label>
+              <input type="date" id="reserveDate" name="date" required>
+              <p class="error-msg"></p>
+            </div>
+            <div class="form-group" data-field="people" data-required>
+              <label for="reservePeople">预约人数 <em>*</em></label>
+              <input type="number" id="reservePeople" name="people" min="2" max="8" placeholder="2—8 人" required>
+              <p class="error-msg"></p>
+            </div>
+          </div>
+
+          <div class="form-group" data-field="slot" data-required>
+            <label>预约时段 <em>*</em></label>
+            <div class="slot-grid">
+              <div class="slot" data-slot="上午 08:00—12:00">上午 08:00—12:00<small>4 小时</small></div>
+              <div class="slot" data-slot="下午 14:00—18:00">下午 14:00—18:00<small>4 小时</small></div>
+              <div class="slot" data-slot="晚上 19:00—22:00">晚上 19:00—22:00<small>3 小时</small></div>
+            </div>
+            <p class="error-msg"></p>
+            <input type="hidden" id="slotName" name="slotName">
+          </div>
+
+          <div class="form-row">
+            <div class="form-group" data-field="name" data-required>
+              <label for="reserveName">预约人姓名 <em>*</em></label>
+              <input type="text" id="reserveName" name="name" placeholder="请输入真实姓名" required>
+              <p class="error-msg"></p>
+            </div>
+            <div class="form-group" data-field="studentId" data-required>
+              <label for="reserveSid">学号 / 工号 <em>*</em></label>
+              <input type="text" id="reserveSid" name="studentId" placeholder="请输入学号或工号" required>
+              <p class="error-msg"></p>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group" data-field="phone" data-required>
+              <label for="reservePhone">联系手机 <em>*</em></label>
+              <input type="tel" id="reservePhone" name="phone" maxlength="11" placeholder="用于接收预约提醒" required>
+              <p class="error-msg"></p>
+            </div>
+            <div class="form-group" data-field="purpose" data-required>
+              <label for="reservePurpose">使用用途 <em>*</em></label>
+              <input type="text" id="reservePurpose" name="purpose" data-min="5" placeholder="如：课程小组讨论、项目答辩演练" required>
+              <p class="error-msg"></p>
+            </div>
+          </div>
+
+          <div class="form-actions">
+            <button type="submit" class="btn btn-primary">提交预约</button>
+            <button type="reset" class="btn btn-outline">清空重填</button>
+          </div>
+          <div class="form-success" id="reserveSuccess"></div>
+        </form>
+
+        <div class="section-head" style="margin-top:52px;">
+          <h2>我的预约</h2>
+          <p>预约记录保存在当前浏览器中，可随时取消。</p>
+        </div>
+        <div class="reserve-list" id="reserveList"></div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-col">
+        <h3>广西民族师范学院图书馆</h3>
+        <p>博学笃行，开卷有益。本馆致力于为全校师生提供文献资源、学习空间与信息服务。</p>
+      </div>
+      <div class="footer-col">
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="index.html">网站首页</a></li>
+          <li><a href="collection.html">馆藏检索</a></li>
+          <li><a href="services.html">读者服务</a></li>
+          <li><a href="news.html">馆内资讯</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>常用服务</h4>
+        <ul>
+          <li><a href="reserve.html">研讨室预约</a></li>
+          <li><a href="my-borrow.html">借阅查询 / 续借</a></li>
+          <li><a href="e-resources.html">电子资源</a></li>
+          <li><a href="interlibrary.html">文献传递</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>联系我们</h4>
+        <ul>
+          <li>📍 广西崇左市江州区佛子路 23 号 图书馆</li>
+          <li>☎ 服务台：0771-7871861（示例）</li>
+          <li>✉ 邮箱：lib@gxnun.edu.cn（示例）</li>
+          <li>🕘 开放时间：08:00—22:00</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <p>© 2026 广西民族师范学院图书馆（教学演示站点，信息均为虚构）｜ 前端企业项目实践作业</p>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-top" id="backTop" aria-label="返回顶部">↑</button>
+  <script src="js/main.js"></script>
+  <script src="js/service.js"></script>
+</body>
+</html>

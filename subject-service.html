@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>学科服务 - 广西民族师范学院图书馆</title>
+  <meta name="description" content="预约学科馆员的定题检索、查收查引等咨询服务">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-active="services">
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html" aria-label="广西民族师范学院图书馆首页">
+        <span class="logo-mark">📚</span>
+        <span class="logo-text">
+          <strong>广西民族师范学院图书馆</strong>
+          <small>GUANGXI MINZU NORMAL UNIVERSITY LIBRARY</small>
+        </span>
+      </a>
+      <button class="nav-toggle" type="button" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mainNav">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="main-nav" id="mainNav">
+        <a href="index.html" data-nav="home">首页</a>
+        <a href="collection.html" data-nav="collection">馆藏检索</a>
+        <a href="services.html" data-nav="services">读者服务</a>
+        <a href="news.html" data-nav="news">馆内资讯</a>
+        <a href="about.html" data-nav="about">关于我们</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="page-hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="面包屑导航">
+          <a href="index.html">首页</a><span>/</span>
+          <a href="services.html">读者服务</a><span>/</span>
+          <span>学科服务</span>
+        </nav>
+        <h1>学科服务</h1>
+        <p>学科馆员为教学科研提供定题检索、查收查引、专利情报与论文写作指导。</p>
+      </div>
+    </div>
+
+    <section class="section">
+      <div class="container">
+        <div class="info-grid">
+          <div class="info-card">
+            <div class="ic-icon">🔎</div>
+            <h4>定题检索</h4>
+            <p>根据您的研究方向定期推送最新文献，可按周、按月生成检索结果。</p>
+          </div>
+          <div class="info-card">
+            <div class="ic-icon">📑</div>
+            <h4>查收查引</h4>
+            <p>出具论文被 SCI/SSCI/EI/CSSCI 收录及引用情况的证明，用于评奖、职称评审等。</p>
+          </div>
+          <div class="info-card">
+            <div class="ic-icon">💡</div>
+            <h4>专利与情报分析</h4>
+            <p>提供专利检索、竞品分析、学科态势分析等科研支持。</p>
+          </div>
+          <div class="info-card">
+            <div class="ic-icon">📊</div>
+            <h4>科研数据管理</h4>
+            <p>协助数据存储、备份、引用规范与数据共享平台使用。</p>
+          </div>
+          <div class="info-card">
+            <div class="ic-icon">🎓</div>
+            <h4>新生入馆教育</h4>
+            <p>开展馆藏、检索、数据库与学术规范培训，可预约班级专场。</p>
+          </div>
+          <div class="info-card">
+            <div class="ic-icon">🧑‍🏫</div>
+            <h4>一对一咨询</h4>
+            <p>学科馆员可针对毕业论文选题、文献综述与引用格式提供一对一指导。</p>
+          </div>
+        </div>
+
+        <div class="split-grid" style="margin-top:40px;">
+          <div class="side-panel">
+            <h3>预约学科咨询</h3>
+            <p>提交需求后，学科馆员将在 1 个工作日内与您确认咨询时间与方式（线下办公室或线上会议）。</p>
+            <div class="contact-line">
+              学科服务台：0771-7871861 转 5（示例）<br>
+              咨询邮箱：subject@gxnun.edu.cn（示例）<br>
+              接待时间：工作日 09:00—17:00
+            </div>
+          </div>
+
+          <form class="form-card" data-validate-form novalidate>
+            <div class="section-head" style="text-align:left;margin:0 0 22px;">
+              <h2 style="font-size:22px;">预约咨询表单</h2>
+            </div>
+            <div class="form-row">
+              <div class="form-group" data-field="name" data-required>
+                <label for="ssName">姓名 <em>*</em></label>
+                <input type="text" id="ssName" name="name" required>
+                <p class="error-msg"></p>
+              </div>
+              <div class="form-group" data-field="studentId" data-required>
+                <label for="ssSid">学号 / 工号 <em>*</em></label>
+                <input type="text" id="ssSid" name="studentId" required>
+                <p class="error-msg"></p>
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group" data-field="phone" data-required>
+                <label for="ssPhone">联系手机 <em>*</em></label>
+                <input type="tel" id="ssPhone" name="phone" maxlength="11" required>
+                <p class="error-msg"></p>
+              </div>
+              <div class="form-group" data-field="service" data-required>
+                <label for="ssService">需求类型 <em>*</em></label>
+                <select id="ssService" name="service" required>
+                  <option value="">请选择</option>
+                  <option>定题检索</option>
+                  <option>查收查引</option>
+                  <option>专利 / 情报分析</option>
+                  <option>科研数据管理</option>
+                  <option>论文写作与引用指导</option>
+                  <option>新生入馆培训</option>
+                </select>
+                <p class="error-msg"></p>
+              </div>
+            </div>
+            <div class="form-group" data-field="date" data-required>
+              <label for="ssDate">期望咨询日期 <em>*</em></label>
+              <input type="date" id="ssDate" name="date" required>
+              <p class="error-msg"></p>
+            </div>
+            <div class="form-group" data-field="content" data-required>
+              <label for="ssContent">需求描述 <em>*</em></label>
+              <textarea id="ssContent" name="content" rows="4" data-min="10" placeholder="请简要说明研究方向、需要解决的问题与期望的咨询方式" required></textarea>
+              <p class="error-msg"></p>
+            </div>
+            <div class="form-actions">
+              <button type="submit" class="btn btn-primary">提交预约</button>
+              <button type="reset" class="btn btn-outline">清空重填</button>
+            </div>
+            <div class="form-success" data-success>预约已提交！学科馆员将尽快与您联系确认咨询安排。</div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-col">
+        <h3>广西民族师范学院图书馆</h3>
+        <p>博学笃行，开卷有益。本馆致力于为全校师生提供文献资源、学习空间与信息服务。</p>
+      </div>
+      <div class="footer-col">
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="index.html">网站首页</a></li>
+          <li><a href="collection.html">馆藏检索</a></li>
+          <li><a href="services.html">读者服务</a></li>
+          <li><a href="news.html">馆内资讯</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>常用服务</h4>
+        <ul>
+          <li><a href="reserve.html">研讨室预约</a></li>
+          <li><a href="my-borrow.html">借阅查询 / 续借</a></li>
+          <li><a href="e-resources.html">电子资源</a></li>
+          <li><a href="interlibrary.html">文献传递</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>联系我们</h4>
+        <ul>
+          <li>📍 广西崇左市江州区佛子路 23 号 图书馆</li>
+          <li>☎ 服务台：0771-7871861（示例）</li>
+          <li>✉ 邮箱：lib@gxnun.edu.cn（示例）</li>
+          <li>🕘 开放时间：08:00—22:00</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <p>© 2026 广西民族师范学院图书馆（教学演示站点，信息均为虚构）｜ 前端企业项目实践作业</p>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-top" id="backTop" aria-label="返回顶部">↑</button>
+  <script src="js/main.js"></script>
+  <script src="js/service.js"></script>
+</body>
+</html>
